@@ -1,0 +1,1 @@
+[original doc](https://oss.oetiker.ch/rrdtool/tut/rrdtutorial.en.html)
